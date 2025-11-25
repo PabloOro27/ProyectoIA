@@ -1,6 +1,0 @@
-# Librerías esenciales
-numpy
-pandas
-matplotlib
-scikit-learn
-pillow  # Para manejar imágenes
